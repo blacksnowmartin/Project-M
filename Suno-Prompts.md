@@ -63,9 +63,6 @@ create a youtube thumbnail for a music video title " " artist name " "   Indicat
 ```bash
 Instrumental Cover
 ```
-```bash
-...===///,,,!!!@@@###$$$%%%&&&((()))
-```
 
 ```bash
 Melodic UK Drill, emotional guitar loops, sharp sliding 808s, crisp rimshots, 140 BPM, melancholic storytelling vibe, gritty street ambience.
