@@ -1,6 +1,10 @@
 
 Following are prompts
 ```bash
+Atmospheric Electro House, Melodic Progressive House, Emotional breathy female vocals, 126 BPM, melancholy piano intro, dark atmospheric pads, driving synth bassline, soaring pluck synth drop, euphoric, cinematic EDM
+```
+
+```bash
 bass acoustics, edm, electrohouse
 ```
 ```bash
